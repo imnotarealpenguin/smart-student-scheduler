@@ -1,0 +1,36 @@
+# SMART STUDENT SCHEDULER — Sample Prompt Template
+
+🎯 GOAL: Help GPT understand your academic schedule and preferences, so it can build a personalized weekly plan for you.
+
+---
+
+🎓 SUBJECTS / DEADLINES:
+- [List your classes, assignments, exams, and due dates]
+  Example:
+  - Physics exam on Friday
+  - 3 math problem sets due Wednesday
+  - Philosophy essay due next Tuesday
+
+⏱️ AVAILABLE STUDY TIME:
+- Weekdays: [e.g. 6pm to 10pm]
+- Weekends: [e.g. 10am to 5pm]
+
+🧠 PREFERENCES:
+- Prioritize [subject]
+- Use [Pomodoro / Deep Work / flexible pacing]
+- Add breaks and help me avoid burnout
+
+---
+
+✍️ Sample Input (you can copy this into ChatGPT):
+
+I have the following:
+- Physics exam on Friday
+- 3 math problem sets due Wednesday
+- Philosophy essay due next Tuesday
+
+I can study:
+- Mon to Fri: 6pm to 10pm
+- Sat/Sun: 10am to 5pm
+
+I prefer studying Math first and Philosophy last. Add breaks and help me avoid burnout.
